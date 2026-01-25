@@ -89,5 +89,8 @@ This system ensures data integrity through relational constraints and enables an
 ## ✅ Final Conclusion
 
 This project demonstrates how SQL can be used to build a complete end-to-end Library Management System that supports both operational workflows and analytical reporting.
+
 By combining structured schema design, business-driven queries, CTAS operations, and stored procedures, the system delivers accurate insights and reliable data management.
+
 Such an approach closely aligns with real-world applications in libraries, educational institutions, and content rental platforms where structured data, performance tracking, and operational efficiency are critical.
+
