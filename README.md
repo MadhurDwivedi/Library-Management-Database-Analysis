@@ -1,4 +1,5 @@
 # 📚 Library Management SQL Analysis
+![Background Image](https://github.com/MadhurDwivedi/Library_Management_SQL_Analysis/blob/main/Background%20Image.jpg)
 ## 📌 Project Objective
 The objective of this project is to design and analyze a Library Management System using SQL, focusing on structured data modeling, transactional operations, and business-driven analysis.
 
