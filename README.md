@@ -17,8 +17,7 @@ This system ensures data integrity through relational constraints and enables an
   - 5. Issued books
   - 6. Returned books
 - Data is inserted manually using SQL DML statements to simulate real-world library transactions.
-- Dataset Link:
-- <a href="https://github.com/MadhurDwivedi/Library_Management_SQL_Analysis/tree/main/Dataset">Dataset</a>
+- Dataset Link: <a href="https://github.com/MadhurDwivedi/Library_Management_SQL_Analysis/tree/main/Dataset">Dataset</a>
 
 ---
 
