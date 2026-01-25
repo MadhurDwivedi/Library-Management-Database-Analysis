@@ -10,12 +10,12 @@ This system ensures data integrity through relational constraints and enables an
 
 ## 🗂️ Dataset Used
 - The dataset is created and managed within the database environment. It includes structured records related to:
-  - 1. Library branches
-  - 2. Employees
-  - 3. Members
-  - 4. Books
-  - 5. Issued books
-  - 6. Returned books
+  - Library branches
+  - Employees
+  - Members
+  - Books
+  - Issued books
+  - Returned books
 - Data is inserted manually using SQL DML statements to simulate real-world library transactions.
 - Dataset Link: <a href="https://github.com/MadhurDwivedi/Library_Management_SQL_Analysis/tree/main/Dataset">Dataset</a>
 
